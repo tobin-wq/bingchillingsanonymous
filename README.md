@@ -1,1 +1,2 @@
 # bingchillingsanonymous
+bingchillingsanonymous is a group I formed with my friends at school. At first I did it as a joke but than I decided to make it into a website. I made some of them math games so we can play them during class without getting in trouble. At the bottom there's a link that basically lets you preview YouTube since it's blocked. I came up with the name because of the Bing Chilling meme. If you want to check it out, it's on https://bingchillingsanonymous.surge.sh
