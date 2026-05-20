@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bing Chilling Anonymous - Math Games</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍦</text></svg>">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; user-select: none; }
+  html, body { width: 100%; min-height: 100%; background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%); color: #fff; overflow-x: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; padding: 40px 20px; min-height: 100vh; }
+
+  h1 { font-size: 64px; font-weight: 900; margin-bottom: 8px; background: linear-gradient(90deg, #ffeb3b, #ff5722, #e91e63, #9c27b0); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; text-align: center; line-height: 1.1; }
+  .subtitle { font-size: 18px; color: #b0bec5; margin-bottom: 8px; text-align: center; }
+  .tagline { font-size: 14px; color: #78909c; margin-bottom: 50px; text-align: center; font-style: italic; }
+
+  .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; max-width: 900px; width: 100%; }
+
+  .game-card { background: rgba(255,255,255,0.08); border: 2px solid rgba(255,255,255,0.15); border-radius: 20px; padding: 28px; text-align: center; cursor: pointer; transition: all 0.2s; text-decoration: none; color: #fff; display: flex; flex-direction: column; align-items: center; }
+  .game-card:hover { transform: translateY(-6px); border-color: #ffeb3b; box-shadow: 0 12px 32px rgba(255,235,59,0.3); background: rgba(255,255,255,0.15); }
+  .game-emoji { font-size: 72px; margin-bottom: 16px; }
+  .game-title { font-size: 24px; font-weight: 900; margin-bottom: 8px; }
+  .game-desc { font-size: 14px; color: #b0bec5; margin-bottom: 16px; line-height: 1.4; }
+  .game-tag { display: inline-block; padding: 4px 12px; font-size: 11px; background: #ff5722; border-radius: 12px; font-weight: bold; letter-spacing: 1px; }
+
+  footer { margin-top: 60px; font-size: 12px; color: #546e7a; text-align: center; }
+  footer a { color: #78909c; }
+
+  @media (max-width: 600px) {
+    h1 { font-size: 42px; }
+  }
+</style>
+</head>
+<body>
+  <h1>BING CHILLING<br>ANONYMOUS</h1>
+  <div class="subtitle">🍦 Math games that don't suck 🍦</div>
+  <div class="tagline">"Bing Chilling" — John Cena</div>
+
+  <div class="games">
+    <a href="/ninja.html" class="game-card">
+      <div class="game-emoji">🍉</div>
+      <div class="game-title">Math Ninja</div>
+      <div class="game-desc">Slice the fruit with the right answer. Don't slice bombs! Combo for huge points.</div>
+      <div class="game-tag">ACTION</div>
+    </a>
+
+    <a href="/cookie.html" class="game-card">
+      <div class="game-emoji">🍪</div>
+      <div class="game-title">Math Cookie Clicker</div>
+      <div class="game-desc">Click cookies, solve problems for huge bonuses, buy bakers and rockets.</div>
+      <div class="game-tag">IDLE</div>
+    </a>
+
+    <a href="/slap.html" class="game-card">
+      <div class="game-emoji">🍦</div>
+      <div class="game-title">Bing Slapping</div>
+      <div class="game-desc">Slap your opponents off the ice cream platform. Pick a glove, win the match.</div>
+      <div class="game-tag">BATTLE</div>
+    </a>
+
+    <a href="/enemies.html" class="game-card">
+      <div class="game-emoji">🎯</div>
+      <div class="game-title">Bing Enemies</div>
+      <div class="game-desc">3D arena shooter. WASD + mouse. Shoot ice cream scoops at rival cones. First to 10 wins.</div>
+      <div class="game-tag">3D FPS</div>
+    </a>
+
+    <a href="/doors.html" class="game-card">
+      <div class="game-emoji">🚪</div>
+      <div class="game-title">Door Chilling</div>
+      <div class="game-desc">Run through 25 doors of the Chilling Hotel. Hide from Brain Freeze. Don't look at Sprinkles.</div>
+      <div class="game-tag">HORROR</div>
+    </a>
+
+    <a href="/flappy.html" class="game-card">
+      <div class="game-emoji">🐤</div>
+      <div class="game-title">Flappy Bing</div>
+      <div class="game-desc">Tap to flap your ice cream cone past the waffle pipes. How high can you score?</div>
+      <div class="game-tag">ARCADE</div>
+    </a>
+  </div>
+
+  <footer>
+    Made with 🧠 by Feather &middot; More games coming soon<br>
+    <a href="https://downsocial.io/youtube/video/" target="_blank" rel="noopener noreferrer">🎥 YouTube Video Downloader</a><br>
+    <span style="color:#90a4ae; margin-top:6px; display:inline-block;">made by Tobin Maymin</span>
+  </footer>
+</body>
+</html>
